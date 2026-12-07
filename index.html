@@ -1,69 +1,63 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>DSP Project</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSP Audio Signal Analysis</title>
 <style>
-body{
-    margin:0;
-    font-family:Arial;
-    background:#0b0f19;
-    color:white;
-    text-align:center;
-}
-
-h1{
-    color:#00ffcc;
-    margin-top:30px;
-}
-
-p{
-    color:#aaa;
-}
-
-.btn{
-    display:block;
-    width:270px;
-    margin:12px auto;
-    padding:14px;
-    background:#1f2937;
-    color:white;
-    text-decoration:none;
-    border-radius:10px;
-    transition:0.3s;
-}
-
-.btn:hover{
-    background:#00ffcc;
-    color:black;
-}
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+    background: #0b0f19;
+    color: #e8ecf4;
+    text-align: center;
+    padding: 32px 20px 56px;
+  }
+  h1 { color: #00ffcc; margin: 0 0 8px; font-size: 30px; }
+  .sub { color: #9aa4b8; margin: 0 auto 28px; max-width: 620px; line-height: 1.6; }
+  .banner {
+    display: block;
+    max-width: 100%;
+    max-height: 60vh;
+    margin: 0 auto 32px;
+    border-radius: 14px;
+  }
+  .links { max-width: 340px; margin: 0 auto; }
+  .btn {
+    display: block;
+    padding: 13px 16px;
+    margin: 10px 0;
+    background: #1b2334;
+    border: 1px solid #2b3547;
+    color: #e8ecf4;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background .2s, color .2s;
+  }
+  .btn:hover { background: #00ffcc; color: #06121a; }
+  footer { color: #6d7688; font-size: 14px; margin-top: 36px; }
+  a { color: #00ffcc; }
 </style>
-
 </head>
-
 <body>
 
 <h1>DSP Audio Signal Analysis</h1>
-<p>Real-time sound processing using Arduino & Python</p>
+<p class="sub">An Arduino microphone and a Python desktop app: the sound level is plotted live and labelled calm, normal or angry.</p>
 
-<a class="btn" href="./Technical_Report.pdf" target="_blank">📄 view Report</a>
+<img class="banner" src="./banner.jpeg" alt="DSP Audio Signal Analysis banner">
 
-<a class="btn" href="./audio_presentation.pdf" target="_blank">🖥️ view Presentation</a>
+<div class="links">
+  <a class="btn" href="./Recording.mp4" target="_blank" rel="noopener">Demo video</a>
+  <a class="btn" href="./Technical_Report.pdf" target="_blank" rel="noopener">Technical report (PDF)</a>
+  <a class="btn" href="./audio_presentation.pdf" target="_blank" rel="noopener">Presentation (PDF)</a>
+  <a class="btn" href="./python_gui.py" target="_blank" rel="noopener">Python app</a>
+  <a class="btn" href="./arduino_code.ino" target="_blank" rel="noopener">Arduino sketch</a>
+  <a class="btn" href="https://github.com/yousef220/DSP_PROJECT" target="_blank" rel="noopener">Source on GitHub</a>
+</div>
 
-<a class="btn" href="https://drive.google.com/file/d/1FhFrWwTj01CefMfA2Igqhq_E_0l0DSpJ/view?usp=sharing" target="_blank">
-🎥 view Demo Video
-</a>
-<a class="btn" href="https://drive.google.com/file/d/12gp7PXVqx4md3ksj-UUDyDLme_jkJPIr/view?usp=sharing" target="_blank">
-🐍 view Python Code
-</a>
-
-<a class="btn" href="https://drive.google.com/file/d/1PduJeGvVaGa48TRaZElORMw8I1v1pzn2/view?usp=sharing" target="_blank">
-🔌 view Arduino Code
-</a>
-<a class="btn" href="./login.jpeg"  target="_blank">🔐 view Login Image</a>
-
-<a class="btn" href="./banar.jpeg"target="_blank">🖼️ view Banner</a>
+<footer>Yousef Mohamed Elsayed</footer>
 
 </body>
 </html>
